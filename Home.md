@@ -1,3 +1,3 @@
 Welcome to the lernblog wiki!
 
-Link zu Page [New Page]
+Link zu [Page](Next-page)
